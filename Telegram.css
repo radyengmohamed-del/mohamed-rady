@@ -1,0 +1,36 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  background: black;
+  color: white;
+  margin-top: 35%;
+}
+
+.card {
+  width: 100%;
+  background: #b1b1b1;
+  padding: 20px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+}
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.btn {
+  background: #0088cc;
+  padding: 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+  border: 2px solid #00e5ff;
+}
+
+.btn:hover {
+  background: #0088ccaf;
+  transform: scale(1.05);
+}
+

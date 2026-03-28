@@ -1,0 +1,159 @@
+/* خلفية عامة */
+body {
+  margin-top: 30px;
+  font-family: 'Cairo', sans-serif;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* height: 100vh; */
+  color: white;
+}
+
+
+/* الكارت */
+.card {
+  margin-top: 30px;
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0px 0px 30px rgba(0,0,0,0.5);
+}
+
+/* الصورة */
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #1877f2;
+  box-shadow: #1877f2 0px 0px 30px ;
+}
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* الاسم */
+.card h2 {
+  margin: 15px 0 5px;
+  font-size: 30px;
+}
+.subtitle {
+  font-size: 20px;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+/* الأزرار */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #111;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #1b1b1b;
+}
+.phone {
+    background: #25d366;
+    border: 2px solid #00e5ff;
+}
+.phone:hover {
+    background: #1ebe5b;
+}
+.whatsapp {
+    background: #128c7e;
+    border: 2px solid #00e5ff;
+}
+.whatsapp:hover {
+    background: #0f7469;
+}
+.telegram {
+    background: #0088cc;
+    border: 2px solid #00e5ff;
+}
+.telegram:hover {
+    background: #007ab8;
+}
+.facebook {
+    background: #1877f2;
+    border: 2px solid #00e5ff;
+}
+.facebook:hover {
+    background: #1876f29a;
+    border: 2px solid #00e5ff;
+}
+.instagram {
+    background: #e1306c;
+    border: 2px solid #00e5ff;
+}
+.instagram:hover {
+    background: #e1306bc8;
+}
+.tiktok {
+    background: #1b1b1b;
+    border: 2px solid #00e5ff;
+}
+.tiktok:hover {
+    background: #1b1b1b95;
+}
+
+.snapchat {
+    background: #ffe600eb;
+    border: 2px solid #00e5ff;
+}
+.snapchat:hover {
+    background: #FFE600c8;
+}
+.twitter {
+    background: #ffffff97;
+    border: 2px solid #00e5ff;
+}
+.twitter:hover {
+    background: #ffffffbd;
+}
+
+
+/* أيقونات */
+.btn i {
+    font-size: 22px;
+}
+.btn b {
+    font-weight: bold;
+}
+/* تنسيق للأجهزة الصغيرة */
+@media (max-width: 400px) {
+  .card {
+    width: 90%;
+    padding: 15px;
+  }
+  .btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+  .btn i {
+    font-size: 20px;
+  }
+}
